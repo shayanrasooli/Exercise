@@ -6,7 +6,7 @@ tasks= file_manager.read_file()
 
 while True:
     choice= task_manager.show_menu()
-    print(choice)
+    # print(choice)
     if choice == "1":
         new= task_manager.add_task()
         new["id"]= tasks[-1]["id"] + 1 if tasks else 1
@@ -33,3 +33,5 @@ while True:
         print("Goodbye!")
         print("See you next time.")
         break
+    else:
+        print("invalide input")

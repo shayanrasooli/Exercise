@@ -1,5 +1,5 @@
 # print(tasks)
-import config
+import app.core as cr
 
 def show_menu():
     print("="*32)
@@ -41,9 +41,9 @@ def show_all_tasks(tasks):
 def add_task():
     task= input ("Enter task title: ")
     while True:
-        print("Available Priorities:\n",config.PRIORITIES)
+        print("Available Priorities:\n",cr.PRIORITIES)
         priority= input ("Enter priority:\n")
-        if priority.upper() in config.PRIORITIES:
+        if priority.upper() in cr.PRIORITIES:
             print ("Task added successfuly!")
             return {"title":task, "priority": priority}
         else:

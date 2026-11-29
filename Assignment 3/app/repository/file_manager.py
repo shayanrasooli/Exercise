@@ -1,5 +1,5 @@
 import json
-from config import FILE_PATH
+from app.core import FILE_PATH
 def read_file():
     try:
         with open(FILE_PATH, "r") as file:
